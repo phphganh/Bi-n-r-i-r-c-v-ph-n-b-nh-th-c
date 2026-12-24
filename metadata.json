@@ -1,0 +1,6 @@
+{
+  "name": "Biến Ngẫu Nhiên Rời Rạc & Phân Bố Nhị Thức | Toán 12",
+  "description": "Khám phá bảng phân bố xác suất, kì vọng E(X), phương sai V(X), độ lệch chuẩn σ(X), công thức Bernoulli, mô phỏng Monte Carlo và bài tập trắc nghiệm Toán 12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
